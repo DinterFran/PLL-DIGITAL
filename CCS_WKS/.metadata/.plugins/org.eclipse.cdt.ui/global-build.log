@@ -1,0 +1,73 @@
+
+**** Build of configuration Flash for project SdC-F28027-V01 ****
+
+"C:\\ticc\\ccsv5\\utils\\bin\\gmake" -k all 
+'Building file: ../Control/Control.c'
+'Invoking: C2000 Compiler'
+"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/bin/cl2000" -v28 -ml -mt --float_support=softlib -O0 -g --include_path="C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/include" --include_path="D:/fran y flor/CCS_WKS/device_support/f2802x/v210" --include_path="C:/ticc/xdais_7_21_01_07/packages/ti/xdais" --include_path="D:/fran y flor/CCS_WKS/device_support/iqmath/v160/include" --define="_FLASH" --define=NDEBUG --define="_DEBUG" --define="LARGE_MODEL" --quiet --verbose_diagnostics --diag_warning=225 --gen_func_subsections=on --output_all_syms --cdebug_asm_data --preproc_with_compile --preproc_dependency="Control/Control.pp" --obj_directory="Control"  "../Control/Control.c"
+"../Control/Control.c", line 97: warning: variable "OutputZ0" is used before
+          its value is set
+  			if      (OutputZ0>0.25)  OutputSat=0.25;
+  			         ^
+
+'Finished building: ../Control/Control.c'
+' '
+'Building target: Example_F2802xLaunchPad_demo.out'
+'Invoking: C2000 Linker'
+"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/bin/cl2000" -v28 -ml -mt --float_support=softlib -O0 -g --define="_FLASH" --define=NDEBUG --define="_DEBUG" --define="LARGE_MODEL" --quiet --verbose_diagnostics --diag_warning=225 --gen_func_subsections=on --output_all_syms --cdebug_asm_data -z --stack_size=0x300 -m"Example_F2802xLaunchPad_demo.map" --heap_size=0x200 --warn_sections -i"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/lib" -i"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/include" -i"D:/fran y flor/CCS_WKS/SdC-F28027-V01" -i"D:/fran y flor/CCS_WKS/device_support/f2802x/v210/F2802x_common/lib" --reread_libs --verbose_diagnostics --issue_remarks --entry_point=code_start --rom_model -o "Example_F2802xLaunchPad_demo.out"  "./Control/Control.obj" "./Pwm/Pwm.obj" "./SciGui/SerialCom.obj" "./SciGui/SciGui.obj" "./main.obj" "./F2802x_Sci.obj" -l"D:/fran y flor/CCS_WKS/SdC-F28027-V01\..\device_support\f2802x\v210/f2802x_common/cmd/F28027.cmd" -l"rts2800_ml.lib" -l"IQmath.lib" "D:/fran y flor/CCS_WKS/device_support/f2802x/v210/f2802x_headers/cmd/F2802x_Headers_nonBIOS.cmd" "D:/fran y flor/CCS_WKS/device_support/f2802x/v210/f2802x_common/lib/driverlib.lib" 
+warning: entry-point symbol other than "_c_int00" specified:  "code_start"
+'Finished building target: Example_F2802xLaunchPad_demo.out'
+' '
+
+**** Build Finished ****
+
+**** Build of configuration Flash for project SdC-F28027-V01 ****
+
+"C:\\ticc\\ccsv5\\utils\\bin\\gmake" -k all 
+gmake: Nothing to be done for `all'.
+
+**** Build Finished ****
+
+**** Build of configuration Flash for project SdC-F28027-V01 ****
+
+"C:\\ticc\\ccsv5\\utils\\bin\\gmake" -k all 
+'Building file: ../Control/Control.c'
+'Invoking: C2000 Compiler'
+"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/bin/cl2000" -v28 -ml -mt --float_support=softlib -O0 -g --include_path="C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/include" --include_path="D:/fran y flor/CCS_WKS/device_support/f2802x/v210" --include_path="C:/ticc/xdais_7_21_01_07/packages/ti/xdais" --include_path="D:/fran y flor/CCS_WKS/device_support/iqmath/v160/include" --define="_FLASH" --define=NDEBUG --define="_DEBUG" --define="LARGE_MODEL" --quiet --verbose_diagnostics --diag_warning=225 --gen_func_subsections=on --output_all_syms --cdebug_asm_data --preproc_with_compile --preproc_dependency="Control/Control.pp" --obj_directory="Control"  "../Control/Control.c"
+"../Control/Control.c", line 97: warning: variable "OutputZ0" is used before
+          its value is set
+  			if      (OutputZ0>0.25)  OutputSat=0.25;
+  			         ^
+
+'Finished building: ../Control/Control.c'
+' '
+'Building target: Example_F2802xLaunchPad_demo.out'
+'Invoking: C2000 Linker'
+"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/bin/cl2000" -v28 -ml -mt --float_support=softlib -O0 -g --define="_FLASH" --define=NDEBUG --define="_DEBUG" --define="LARGE_MODEL" --quiet --verbose_diagnostics --diag_warning=225 --gen_func_subsections=on --output_all_syms --cdebug_asm_data -z --stack_size=0x300 -m"Example_F2802xLaunchPad_demo.map" --heap_size=0x200 --warn_sections -i"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/lib" -i"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/include" -i"D:/fran y flor/CCS_WKS/SdC-F28027-V01" -i"D:/fran y flor/CCS_WKS/device_support/f2802x/v210/F2802x_common/lib" --reread_libs --verbose_diagnostics --issue_remarks --entry_point=code_start --rom_model -o "Example_F2802xLaunchPad_demo.out"  "./Control/Control.obj" "./Pwm/Pwm.obj" "./SciGui/SerialCom.obj" "./SciGui/SciGui.obj" "./main.obj" "./F2802x_Sci.obj" -l"D:/fran y flor/CCS_WKS/SdC-F28027-V01\..\device_support\f2802x\v210/f2802x_common/cmd/F28027.cmd" -l"rts2800_ml.lib" -l"IQmath.lib" "D:/fran y flor/CCS_WKS/device_support/f2802x/v210/f2802x_headers/cmd/F2802x_Headers_nonBIOS.cmd" "D:/fran y flor/CCS_WKS/device_support/f2802x/v210/f2802x_common/lib/driverlib.lib" 
+warning: entry-point symbol other than "_c_int00" specified:  "code_start"
+'Finished building target: Example_F2802xLaunchPad_demo.out'
+' '
+
+**** Build Finished ****
+
+**** Build of configuration Flash for project SdC-F28027-V01 ****
+
+"C:\\ticc\\ccsv5\\utils\\bin\\gmake" -k all 
+'Building file: ../Control/Control.c'
+'Invoking: C2000 Compiler'
+"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/bin/cl2000" -v28 -ml -mt --float_support=softlib -O0 -g --include_path="C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/include" --include_path="D:/fran y flor/CCS_WKS/device_support/f2802x/v210" --include_path="C:/ticc/xdais_7_21_01_07/packages/ti/xdais" --include_path="D:/fran y flor/CCS_WKS/device_support/iqmath/v160/include" --define="_FLASH" --define=NDEBUG --define="_DEBUG" --define="LARGE_MODEL" --quiet --verbose_diagnostics --diag_warning=225 --gen_func_subsections=on --output_all_syms --cdebug_asm_data --preproc_with_compile --preproc_dependency="Control/Control.pp" --obj_directory="Control"  "../Control/Control.c"
+"../Control/Control.c", line 97: warning: variable "OutputZ0" is used before
+          its value is set
+  			if      (OutputZ0>0.25)  OutputSat=0.25;
+  			         ^
+
+'Finished building: ../Control/Control.c'
+' '
+'Building target: Example_F2802xLaunchPad_demo.out'
+'Invoking: C2000 Linker'
+"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/bin/cl2000" -v28 -ml -mt --float_support=softlib -O0 -g --define="_FLASH" --define=NDEBUG --define="_DEBUG" --define="LARGE_MODEL" --quiet --verbose_diagnostics --diag_warning=225 --gen_func_subsections=on --output_all_syms --cdebug_asm_data -z --stack_size=0x300 -m"Example_F2802xLaunchPad_demo.map" --heap_size=0x200 --warn_sections -i"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/lib" -i"C:/ticc/ccsv5/tools/compiler/c2000_6.1.0/include" -i"D:/fran y flor/CCS_WKS/SdC-F28027-V01" -i"D:/fran y flor/CCS_WKS/device_support/f2802x/v210/F2802x_common/lib" --reread_libs --verbose_diagnostics --issue_remarks --entry_point=code_start --rom_model -o "Example_F2802xLaunchPad_demo.out"  "./Control/Control.obj" "./Pwm/Pwm.obj" "./SciGui/SerialCom.obj" "./SciGui/SciGui.obj" "./main.obj" "./F2802x_Sci.obj" -l"D:/fran y flor/CCS_WKS/SdC-F28027-V01\..\device_support\f2802x\v210/f2802x_common/cmd/F28027.cmd" -l"rts2800_ml.lib" -l"IQmath.lib" "D:/fran y flor/CCS_WKS/device_support/f2802x/v210/f2802x_headers/cmd/F2802x_Headers_nonBIOS.cmd" "D:/fran y flor/CCS_WKS/device_support/f2802x/v210/f2802x_common/lib/driverlib.lib" 
+warning: entry-point symbol other than "_c_int00" specified:  "code_start"
+'Finished building target: Example_F2802xLaunchPad_demo.out'
+' '
+
+**** Build Finished ****

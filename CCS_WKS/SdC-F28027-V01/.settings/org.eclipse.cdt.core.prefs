@@ -1,0 +1,9 @@
+eclipse.preferences.version=1
+environment/project/com.ti.ccstudio.buildDefinitions.C2000.Debug.1394142716/CWD/delimiter=;
+environment/project/com.ti.ccstudio.buildDefinitions.C2000.Debug.1394142716/CWD/operation=replace
+environment/project/com.ti.ccstudio.buildDefinitions.C2000.Debug.1394142716/CWD/value=${PROJECT_ROOT}\\Flash
+environment/project/com.ti.ccstudio.buildDefinitions.C2000.Debug.1394142716/PWD/delimiter=;
+environment/project/com.ti.ccstudio.buildDefinitions.C2000.Debug.1394142716/PWD/operation=replace
+environment/project/com.ti.ccstudio.buildDefinitions.C2000.Debug.1394142716/PWD/value=${PROJECT_ROOT}\\Flash
+environment/project/com.ti.ccstudio.buildDefinitions.C2000.Debug.1394142716/append=true
+environment/project/com.ti.ccstudio.buildDefinitions.C2000.Debug.1394142716/appendContributed=true

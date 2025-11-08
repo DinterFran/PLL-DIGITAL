@@ -1,0 +1,2 @@
+2014.07.17 V1------------
+SCI SCI_setRxFifoIntLevel function correction
